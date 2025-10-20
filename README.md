@@ -16,7 +16,7 @@ rbac-linux-automation/
 ├─ rbac_report.sh         # small reporting helper
 ├─ .gitignore
 ├─ README.md              # this file
-├─ LICENSE
+
 ```
 
 ---
