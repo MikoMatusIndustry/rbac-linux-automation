@@ -32,10 +32,10 @@ rbac-linux-automation/
 
 ##  Installation / Quick start
 
-1. Clone repo (replace `<your-repo-url>`):
+1. Clone https://github.com/MikoMatusIndustry/rbac-linux-automation.git:
 
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/MikoMatusIndustry/rbac-linux-automation.git
 cd rbac-linux-automation
 ```
 
