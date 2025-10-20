@@ -1,0 +1,18 @@
+# system / editor
+.DS_Store
+.vscode/
+
+
+# do NOT commit logs or credentials
+/var/log/
+/root/rbac_credentials.txt
+
+
+# temporary
+*.swp
+*.tmp
+
+
+# envs
+node_modules/
+venv/
